@@ -10,7 +10,6 @@
 
 <div align="center">
  
- 🔭 My passion for tech lands me in B.tech.
  
  🌱 Keen interest in solving real-life problems using technology.
 
